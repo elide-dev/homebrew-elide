@@ -1,7 +1,7 @@
 class Elide < Formula
   desc "Fast runtime, compiler and toolchain for JVM, JavaScript and Python"
   homepage "https://elide.dev"
-  version "1.7.0+20261203"
+  version "1.7.0+20261205"
   license :cannot_represent
 
   livecheck do
@@ -18,10 +18,10 @@ class Elide < Formula
 
     on_arm do
       url "https://github.com/elide-dev/elide/releases/download/#{version}/elide.macos-arm64.txz"
-      sha256 "d56f0cf35fcf1d2e7e9646f562fb410a2a888442effe1192cf902078668f65a8"
+      sha256 "ac86ac2d911da32a855ee3a675070021f77164073869af478ecddc9f47e8c1dd"
       resource "python" do
-        url "https://github.com/elide-dev/elide/releases/download/1.7.0+20261203/elide.python.macos-arm64.txz"
-        sha256 "8dbc76d6d45c5ecfae3a3c7c620c90ddc7e0b451f43e52f5a79ef817182e65b6"
+        url "https://github.com/elide-dev/elide/releases/download/1.7.0+20261205/elide.python.macos-arm64.txz"
+        sha256 "0758b039d737b05dfcd035fb474cab7c1ef84d0dff2d92f6ca77a709fa0a900f"
       end
     end
   end
@@ -29,18 +29,18 @@ class Elide < Formula
   on_linux do
     on_arm do
       url "https://github.com/elide-dev/elide/releases/download/#{version}/elide.linux-arm64.txz"
-      sha256 "8c45cbb4d087a1d43d37fe9bca00b3ee332059770c6741492c15fe65f31ac900"
+      sha256 "0d2cdbc53a33978227d98762b5efff3819b89bf9c48287df4c249fa156d5ddc3"
       resource "python" do
-        url "https://github.com/elide-dev/elide/releases/download/1.7.0+20261203/elide.python.linux-arm64.txz"
-        sha256 "6468485f7c96f627f4409653452af28d53bfe3cafddd53f69d4edd20ab19dd60"
+        url "https://github.com/elide-dev/elide/releases/download/1.7.0+20261205/elide.python.linux-arm64.txz"
+        sha256 "b4336ff873197012fb533ff3661c566decfed96c42461f93ce081c81a9d91e29"
       end
     end
     on_intel do
       url "https://github.com/elide-dev/elide/releases/download/#{version}/elide.linux-amd64.txz"
-      sha256 "1a0322cd20b4cc7ab54b101840ed83382af76979658c1edd0bfc87d26cdc5dba"
+      sha256 "73876075257ad16fb9fbc07d5819d1e7c036c2a24009a8051d0502c448adda26"
       resource "python" do
-        url "https://github.com/elide-dev/elide/releases/download/1.7.0+20261203/elide.python.linux-amd64.txz"
-        sha256 "4d8cd2a99f1f2f097d6d53b91faddaf288e4e92fa8e583e56975159e5258167d"
+        url "https://github.com/elide-dev/elide/releases/download/1.7.0+20261205/elide.python.linux-amd64.txz"
+        sha256 "22c9ee4b9c440ad574b473f33af4f71b421b2521878d1f78fedb4608bbe4cf30"
       end
     end
   end
